@@ -3,155 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Isabel Santos — Physics &amp; Computational Portfolio</title>
-  <style>
-    body {
-      background-color: #141414;
-      color: #e6e6e6;
-      font-family: "Times New Roman", Times, Georgia, serif;
-      margin: 24px auto;
-      padding: 0 14px;
-      max-width: 800px;
-      text-align: center;
-      line-height: 1.45;
-    }
-
-    /* Classic 1990s HTML table borders */
-    table.retro-box {
-      margin: 0 auto 18px auto;
-      border-collapse: separate;
-      border-spacing: 3px;
-      border: 2px ridge #7a7a7a;
-      background-color: #141414;
-    }
-
-    table.retro-box td,
-    table.retro-box th {
-      border: 1px inset #6e6e6e;
-      padding: 10px 16px;
-      vertical-align: middle;
-    }
-
-    table.header-table,
-    table.cv-table {
-      width: 100%;
-    }
-
-    .name-title {
-      font-size: 2rem;
-      font-weight: bold;
-      margin: 0 0 8px 0;
-      letter-spacing: 0.3px;
-    }
-
-    .subtitle {
-      font-size: 1rem;
-      margin: 2px 0;
-    }
-
-    .avatar-cell img {
-      width: 135px;
-      height: 170px;
-      object-fit: cover;
-      display: block;
-      margin: 0 auto;
-      border: 1px solid #555;
-    }
-
-    /* Classic early-web links */
-    a:link {
-      color: #5c9ded;
-      text-decoration: underline;
-    }
-
-    a:visited {
-      color: #9b7ede;
-    }
-
-    a:hover {
-      color: #8ec1ff;
-    }
-
-    /* Navigation button rows */
-    table.nav-row td {
-      min-width: 120px;
-      padding: 8px 14px;
-      font-size: 0.98rem;
-    }
-
-    /* Left-aligned CV & Portfolio content blocks */
-    table.cv-table th {
-      background-color: #1e1e1e;
-      font-size: 1.15rem;
-      text-align: left;
-      letter-spacing: 0.4px;
-    }
-
-    table.cv-table td {
-      text-align: left;
-      vertical-align: top;
-      padding: 12px 16px;
-    }
-
-    .cv-entry {
-      margin-bottom: 12px;
-    }
-
-    .cv-entry:last-child {
-      margin-bottom: 0;
-    }
-
-    .cv-role {
-      font-weight: bold;
-      font-size: 1.03rem;
-    }
-
-    .cv-meta {
-      font-style: italic;
-      color: #bdbdbd;
-      font-size: 0.92rem;
-      margin-bottom: 4px;
-    }
-
-    ul.retro-list {
-      margin: 4px 0 0 18px;
-      padding: 0;
-    }
-
-    ul.retro-list li {
-      margin-bottom: 4px;
-    }
-
-    /* Institutional badges */
-    table.badge-row td {
-      padding: 8px 16px;
-      font-family: Arial, Helvetica, sans-serif;
-      font-weight: bold;
-      font-size: 0.9rem;
-    }
-
-    table.badge-row td a {
-      text-decoration: none;
-    }
-
-    /* Footer */
-    .footer {
-      margin-top: 22px;
-      font-size: 0.85rem;
-      color: #cccccc;
-    }
-
-    .footer .italic-note {
-      font-style: italic;
-      margin-top: 8px;
-      font-size: 0.8rem;
-    }
-  </style>
+  <title>Isabel Santos</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
-<body id="top">
+<body>
 
   <!-- TOP HEADER TABLE -->
-  <table class="retro-box header-table">
+  <table class="retro-box full-width">
     <tr>
       <td style="width: 38%;">
         <div class="name-title">Isabel Santos</div>
@@ -165,136 +23,43 @@
       </td>
 
       <td style="width: 38%;">
-        <div class="subtitle"><strong>Curriculum Vitae &amp; Portfolio</strong></div>
+        <div class="subtitle"><strong>George Mason University Alumna</strong></div>
         <div class="subtitle">Northern Virginia, USA</div>
         <p style="margin: 10px 0;">
-          GitHub: <a href="https://github.com/isabelfsantos">@isabelfsantos</a>
+          Email: <a href="mailto:isantos4@gmu.edu">isantos4 AT gmu DOT edu</a>
         </p>
-        <div class="subtitle"><a href="#education">Education &amp; Coursework</a></div>
-        <div class="subtitle"><a href="#projects">Computational Projects</a></div>
+        <div class="subtitle"><a href="experiences.html">Curriculum Vitae (CV)</a></div>
+        <div class="subtitle"><a href="https://github.com/isabelfsantos" target="_blank" rel="noopener">My GitHub Profile</a></div>
       </td>
     </tr>
   </table>
 
-  <!-- ROW 1: INTERNAL SECTION JUMP LINKS -->
+  <!-- ROW 1: CORE PORTFOLIO SECTIONS -->
   <table class="retro-box nav-row">
     <tr>
-      <td><a href="#education">Education</a></td>
-      <td><a href="#projects">Projects &amp;<br>Code</a></td>
-      <td><a href="#experience">Experience</a></td>
-      <td><a href="#skills">Skills &amp;<br>Languages</a></td>
+      <td><a href="projects.html">Computational<br>Projects</a></td>
+      <td><a href="proposals.html">Educational<br>Proposals</a></td>
+      <td><a href="experiences.html">Experiences &amp;<br>CV</a></td>
     </tr>
   </table>
 
-  <!-- ROW 2: EXTERNAL & REFERENCE LINKS -->
+  <!-- ROW 2: NOTES, CODE & EXPANDABLE SANDBOX -->
+  <table class="retro-box nav-row">
+    <tr>
+      <td><a href="notes.html">Physics &amp; Math<br>Notes</a></td>
+      <td><a href="simulations.html">Simulations &amp;<br>Code Snippets</a></td>
+      <td><a href="reading.html">Reading &amp;<br>Resources</a></td>
+      <td><a href="misc.html">Sandbox &amp;<br>Miscellaneous</a></td>
+    </tr>
+  </table>
+
+  <!-- ROW 3: EXTERNAL ACADEMIC & CODE LINKS -->
   <table class="retro-box nav-row">
     <tr>
       <td><a href="https://github.com/isabelfsantos" target="_blank" rel="noopener">GitHub<br>Repositories</a></td>
       <td><a href="https://arxiv.org" target="_blank" rel="noopener">arXiv.org</a></td>
       <td><a href="https://scholarpedia.org" target="_blank" rel="noopener">Scholarpedia</a></td>
-      <td><a href="https://physics.gmu.edu" target="_blank" rel="noopener">GMU<br>Physics</a></td>
-    </tr>
-  </table>
-
-  <!-- EDUCATION SECTION -->
-  <table class="retro-box cv-table" id="education">
-    <tr>
-      <th>Education</th>
-    </tr>
-    <tr>
-      <td>
-        <div class="cv-entry">
-          <div class="cv-role">George Mason University — Fairfax, VA</div>
-          <div class="cv-meta">B.S. in Physics &bull; Graduated May 2023</div>
-          <div>Selected Coursework: University Physics, Electrodynamics, Differential Equations, Multivariable &amp; Vector Calculus, Computational Techniques in Physics.</div>
-        </div>
-        <div class="cv-entry">
-          <div class="cv-role">University College Dublin — Dublin, Ireland</div>
-          <div class="cv-meta">Undergraduate Physics Studies &bull; Prior to 2021</div>
-        </div>
-      </td>
-    </tr>
-  </table>
-
-  <!-- PROJECTS & PORTFOLIO SECTION -->
-  <table class="retro-box cv-table" id="projects">
-    <tr>
-      <th>Projects &amp; Computational Work</th>
-    </tr>
-    <tr>
-      <td>
-        <div class="cv-entry">
-          <div class="cv-role">Numerical Methods &amp; Differential Equations Modeling</div>
-          <div class="cv-meta">Python &bull; Scientific Computing</div>
-          <ul class="retro-list">
-            <li>Implemented numerical solvers for ordinary and coupled differential equations, including population dynamics and physical systems modeling.</li>
-            <li>Visualized vector fields, phase portraits, and analytical vs. numerical error behavior.</li>
-          </ul>
-        </div>
-        <div class="cv-entry">
-          <div class="cv-role">Electrodynamics &amp; Circuit Analysis Simulations</div>
-          <div class="cv-meta">Python &bull; LaTeX</div>
-          <ul class="retro-list">
-            <li>Modeled electromagnetic field distributions (Gauss's Law applications) and electronic circuit behavior, including half-wave rectifier signal response.</li>
-            <li>Typeset technical derivations, problem sets, and laboratory documentation in LaTeX.</li>
-          </ul>
-        </div>
-      </td>
-    </tr>
-  </table>
-
-  <!-- EXPERIENCE SECTION -->
-  <table class="retro-box cv-table" id="experience">
-    <tr>
-      <th>Experience</th>
-    </tr>
-    <tr>
-      <td>
-        <div class="cv-entry">
-          <div class="cv-role">Academic Mathematics &amp; AP Chemistry Tutor</div>
-          <div class="cv-meta">Independent &amp; Peer Tutoring</div>
-          <ul class="retro-list">
-            <li>Guided students through calculus, differential equations, and AP Chemistry problem-solving with structured analytical frameworks.</li>
-          </ul>
-        </div>
-        <div class="cv-entry">
-          <div class="cv-role">Winter Laboratory Intern — Amerimmune LLC</div>
-          <div class="cv-meta">Fairfax, VA</div>
-          <ul class="retro-list">
-            <li>Processed clinical blood samples and managed accurate laboratory data entry and transfers under strict protocol standards.</li>
-          </ul>
-        </div>
-        <div class="cv-entry">
-          <div class="cv-role">Client Service Representative — Skyline Wellness Center</div>
-          <div class="cv-meta">Arlington, VA</div>
-          <ul class="retro-list">
-            <li>Coordinated client scheduling, billing, and front-desk operations while maintaining facility standards.</li>
-          </ul>
-        </div>
-        <div class="cv-entry">
-          <div class="cv-role">Seasonal Groom &amp; Stable Assistant — Halcyon Farm LLC &amp; Pizazz Farm</div>
-          <div class="cv-meta">Virginia</div>
-          <ul class="retro-list">
-            <li>Managed daily equine care, feeding schedules, and barn operations.</li>
-          </ul>
-        </div>
-      </td>
-    </tr>
-  </table>
-
-  <!-- TECHNICAL SKILLS & LANGUAGES -->
-  <table class="retro-box cv-table" id="skills">
-    <tr>
-      <th>Technical Skills &amp; Languages</th>
-    </tr>
-    <tr>
-      <td>
-        <ul class="retro-list">
-          <li><strong>Programming &amp; Tools:</strong> Python, Java, LaTeX, HTML/CSS, Git &amp; GitHub, Numerical Methods</li>
-          <li><strong>Domain Areas:</strong> Classical Mechanics, Electrodynamics, Differential Equations, Vector Calculus, Laboratory Data Handling</li>
-          <li><strong>Languages:</strong> English, Spanish, Russian, Korean</li>
-        </ul>
-      </td>
+      <td><a href="https://physics.gmu.edu" target="_blank" rel="noopener">GMU Physics &amp;<br>Astronomy</a></td>
     </tr>
   </table>
 
@@ -313,9 +78,7 @@
   <!-- RETRO FOOTER -->
   <div class="footer">
     <div>
-      To return to the top of my home page at any point, click on the
-      <a href="#top" style="text-decoration: none;">&#127968;</a>
-      at the bottom of the page.
+      Contact: <a href="mailto:isantos4@gmu.edu">isantos4@gmu.edu</a>
     </div>
     <div class="italic-note">
       Page last modified on December 16, 2026. On the Web since 2026!
