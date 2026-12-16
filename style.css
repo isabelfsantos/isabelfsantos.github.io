@@ -72,10 +72,14 @@ a:hover {
   color: #0066dd;
 }
 
+table.nav-row {
+  width: 100%;
+  table-layout: fixed;
+}
+
 table.nav-row td {
-  min-width: 145px;
-  padding: 9px 14px;
-  font-size: 0.98rem;
+  padding: 8px 6px;
+  font-size: 0.94rem;
   background-color: #fbfbfa;
 }
 
