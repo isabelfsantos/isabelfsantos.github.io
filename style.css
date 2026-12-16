@@ -4,12 +4,11 @@ body {
   font-family: "Times New Roman", Times, Georgia, serif;
   margin: 24px auto;
   padding: 0 14px;
-  max-width: 800px;
+  max-width: 780px;
   text-align: center;
   line-height: 1.45;
 }
 
-/* Classic 1990s HTML table borders */
 table.retro-box {
   margin: 0 auto 18px auto;
   border-collapse: separate;
@@ -29,12 +28,10 @@ table.full-width {
   width: 100%;
 }
 
-/* Typography */
 .name-title {
   font-size: 2rem;
   font-weight: bold;
   margin: 0 0 8px 0;
-  letter-spacing: 0.3px;
 }
 
 .page-title {
@@ -50,14 +47,13 @@ table.full-width {
 
 .avatar-cell img {
   width: 135px;
-  height: 170px;
+  height: 165px;
   object-fit: cover;
   display: block;
   margin: 0 auto;
   border: 1px solid #555;
 }
 
-/* Classic early-web links */
 a:link {
   color: #5c9ded;
   text-decoration: underline;
@@ -71,19 +67,16 @@ a:hover {
   color: #8ec1ff;
 }
 
-/* Navigation button rows */
 table.nav-row td {
-  min-width: 125px;
+  min-width: 140px;
   padding: 9px 14px;
   font-size: 0.98rem;
 }
 
-/* Content tables for subpages */
 table.content-table th {
   background-color: #1e1e1e;
   font-size: 1.15rem;
   text-align: left;
-  letter-spacing: 0.4px;
 }
 
 table.content-table td {
@@ -125,7 +118,6 @@ ul.retro-list li {
   margin-bottom: 4px;
 }
 
-/* Institutional badges */
 table.badge-row td {
   padding: 8px 16px;
   font-family: Arial, Helvetica, sans-serif;
@@ -137,7 +129,6 @@ table.badge-row td a {
   text-decoration: none;
 }
 
-/* Footer */
 .footer {
   margin-top: 22px;
   font-size: 0.85rem;
