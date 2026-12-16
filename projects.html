@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Computational Projects — Isabel Santos</title>
+  <title>Instrumentation &amp; Projects — Isabel Santos</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -12,8 +12,8 @@
   <table class="retro-box full-width">
     <tr>
       <td>
-        <div class="page-title">Computational Projects &amp; Lab Analysis</div>
-        <div class="subtitle">Numerical Modeling, Monte Carlo Simulations &amp; Experimental Data Processing</div>
+        <div class="page-title">Instrumentation, Hardware &amp; Computational Projects</div>
+        <div class="subtitle">Analog Circuit Characterization, Sensor Signal Processing &amp; Scientific Computing</div>
       </td>
     </tr>
   </table>
@@ -21,42 +21,53 @@
   <table class="retro-box nav-row">
     <tr>
       <td><a href="index.html">Home</a></td>
+      <td><a href="cv.html">CV</a></td>
       <td><a href="proposals.html">Educational Proposals</a></td>
       <td><a href="experiences.html">Experiences &amp; Leadership</a></td>
+      <td><a href="misc.html">Skills &amp; Notes</a></td>
     </tr>
   </table>
 
   <table class="retro-box content-table full-width">
     <tr>
-      <th>Computational &amp; Experimental Work</th>
+      <th>Experimental Instrumentation &amp; Hardware Characterization</th>
     </tr>
     <tr>
       <td>
         <div class="entry">
-          <div class="entry-title">Particle Transport &amp; Diffusion Simulation</div>
-          <div class="entry-meta">Tools: Python, NumPy, Matplotlib &bull; Stochastic Modeling</div>
+          <div class="entry-title">Analog Signal Conditioning &amp; Semiconductor Diode Characterization</div>
+          <div class="entry-meta">Tools: Benchtop Oscilloscope, Function Generator, LabVIEW, Python (SciPy), LaTeX</div>
           <ul class="retro-list">
-            <li><strong>Overview:</strong> Modeled particle transport and diffusion through scattering media using random-walk and Monte Carlo algorithms.</li>
-            <li><strong>Methods &amp; Analysis:</strong> Tracked ensemble trajectories across varying mean-free-path regimes, verified linear mean-squared displacement scaling, and generated multi-panel spatial distribution plots.</li>
-            <li><strong>Code:</strong> <a href="https://github.com/isabelfsantos" target="_blank" rel="noopener">View on GitHub</a></li>
+            <li><strong>Hardware Setup:</strong> Built and tested passive/active RC filter stages, operational amplifier gain networks, and semiconductor diode circuits on the bench, acquiring frequency-response and I-V datasets across operating regimes.</li>
+            <li><strong>Calibration &amp; Error Analysis:</strong> Automated non-linear curve fitting, cutoff-frequency extraction, residual diagnostics, and full analytical + numerical uncertainty propagation in LaTeX technical reports.</li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+  </table>
+
+  <table class="retro-box content-table full-width">
+    <tr>
+      <th>Computational Physics &amp; Signal Modeling</th>
+    </tr>
+    <tr>
+      <td>
+        <div class="entry">
+          <div class="entry-title">Numerical Linear Algebra, Matrix Decomposition &amp; Stability Suite</div>
+          <div class="entry-meta">Tools: Python, NumPy &bull; Scientific Computing &amp; Algorithmic Analysis</div>
+          <ul class="retro-list">
+            <li><strong>Overview:</strong> Implemented core numerical algorithms from scratch using explicit iterative structures—including QR orthogonalization, iterative eigenvalue/eigenvector solvers, Gaussian elimination, Conjugate Gradient solvers, and Kahan compensated summation.</li>
+            <li><strong>Verification:</strong> Benchmarked convergence rates, floating-point cancellation error, and matrix conditioning across ill-conditioned test systems.</li>
+            <li><strong>Code:</strong> <a href="https://github.com/isabelfsantos" target="_blank" rel="noopener">View Repositories on GitHub</a></li>
           </ul>
         </div>
 
         <div class="entry">
-          <div class="entry-title">Analog Signal &amp; Circuit Analysis</div>
-          <div class="entry-meta">Tools: Bench Test Instrumentation, Python (SciPy), LaTeX</div>
+          <div class="entry-title">Stochastic Diffusion &amp; Signal Deconvolution Modeling</div>
+          <div class="entry-meta">Tools: Python, NumPy, SciPy, Matplotlib, LaTeX &bull; Transport &amp; Inverse Problems</div>
           <ul class="retro-list">
-            <li><strong>Overview:</strong> Performed laboratory data acquisition and non-linear parameter fitting for passive analog filter networks (RC circuits) and semiconductor diode response curves.</li>
-            <li><strong>Methods &amp; Analysis:</strong> Automated residual analysis, cutoff-frequency extraction, and full analytical + numerical error propagation in LaTeX technical reports.</li>
-          </ul>
-        </div>
-
-        <div class="entry">
-          <div class="entry-title">Differential Equations &amp; Dynamical Systems Numerical Suite</div>
-          <div class="entry-meta">Tools: Python, NumPy, SciPy &bull; Applied Mathematics</div>
-          <ul class="retro-list">
-            <li><strong>Overview:</strong> Implemented Runge-Kutta and adaptive ODE solvers to study coupled non-linear systems, phase portraits, and stability boundaries.</li>
-            <li><strong>Methods &amp; Analysis:</strong> Benchmarked numerical truncation error against closed-form analytical solutions across varying step sizes.</li>
+            <li><strong>Overview:</strong> Modeled 1D random-walk diffusion and continuum Finite-Difference Method (FDM) PDE evolution of attenuated time-series signals under explicit numerical stability constraints.</li>
+            <li><strong>Analysis:</strong> Evaluated signal-to-noise degradation, spectral broadening (Power Spectral Density), and regularized inverse signal recovery across high- and low-attenuation regimes.</li>
           </ul>
         </div>
       </td>
@@ -65,9 +76,7 @@
 
   <div class="footer">
     <div>
-      To return to my home page at any point, click on the
-      <a href="index.html" style="text-decoration: none; font-size: 1.2rem;" title="Home">&#127968;</a>
-      at the bottom of subsequent pages.
+      <a href="index.html" style="text-decoration: none;" title="Home">&#127968; Return to Home Page</a>
     </div>
     <div class="italic-note">Isabel Santos &bull; <a href="mailto:isantos4@gmu.edu">isantos4@gmu.edu</a></div>
   </div>
